@@ -116,41 +116,41 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="277.48"
+          width="276.86"
           height="8"
           fill="#DA5B0B"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="277.48"
+          x="276.86"
           y="0"
-          width="37.51"
+          width="38.21"
           height="8"
           fill="#dea584"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="314.99"
+          x="315.07"
           y="0"
-          width="23.99"
+          width="23.94"
           height="8"
           fill="#3572A5"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="338.98"
+          x="339.01"
           y="0"
-          width="15.870000000000001"
+          width="15.86"
           height="8"
           fill="#b07219"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="344.85"
+          x="344.87"
           y="0"
           width="12.14"
           height="8"
@@ -159,7 +159,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="346.99"
+          x="347.01"
           y="0"
           width="11.27"
           height="8"
@@ -168,16 +168,16 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="348.26"
+          x="348.28"
           y="0"
-          width="11.03"
+          width="11.02"
           height="8"
           fill="#555555"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="349.28999999999996"
+          x="349.29999999999995"
           y="0"
           width="10.7"
           height="8"
@@ -188,28 +188,28 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#DA5B0B" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Jupyter Notebook 79.28%
+        Jupyter Notebook 79.10%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#dea584" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Rust 10.72%
+        Rust 10.92%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 6.86%
+        Python 6.84%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#b07219" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Java 1.68%
+        Java 1.67%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
